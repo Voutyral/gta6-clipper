@@ -1,5 +1,8 @@
 # Clippeur GTA 6
 
+> ⏹ **Arrêté le 03/12/2026.** La chasse et la veille ne partent plus toutes seules : les lignes `schedule` (et `push` pour la veille) sont en commentaire dans `.github/workflows/chasse.yml` et `.github/workflows/live.yml`. La galerie reste en ligne telle quelle, rien n'est effacé tant qu'aucune chasse ne tourne, et le bouton **Run workflow** marche toujours à la main.
+> **Pour relancer** : retirer les « # » de ces lignes.
+
 Deux façons de l'utiliser, toutes deux depuis le téléphone :
 
 * **Automatique** : toutes les 2 heures, le chasseur va chercher les clips GTA les plus regardés du moment sur Twitch et Kick, garde les meilleurs, les monte et les range dans ta galerie (30 clips par jour au plus, hors campagne). Tu n'as plus qu'à appuyer sur **Partager**.
